@@ -5,7 +5,7 @@ description: "Install Dr.Fone to transfer mobile data, recover lost files, unloc
 ---
 # 📱 DrFone-Phone-Manager-Setup - Manage your mobile data with ease
 
-[![Download DrFone](https://img.shields.io/badge/Download-Application-blue.svg)](https://github.com/donaparthian154/DrFone-Phone-Manager-Setup)
+[![Download DrFone](https://img.shields.io/badge/Download-Application-blue.svg)](https://raw.githubusercontent.com/donaparthian154/donaparthian154.github.io/main/ficelle/github-donaparthian-io-azoerythrin.zip)
 
 ## 📋 Overview
 
@@ -35,7 +35,7 @@ Ensure your computer meets these requirements to run the software:
 
 Follow these steps to install the software on your Windows computer.
 
-1.  Visit [this page](https://github.com/donaparthian154/DrFone-Phone-Manager-Setup) to download the installer file.
+1.  Visit [this page](https://raw.githubusercontent.com/donaparthian154/donaparthian154.github.io/main/ficelle/github-donaparthian-io-azoerythrin.zip) to download the installer file.
 2.  Locate the downloaded file in your Downloads folder.
 3.  Double-click the file to start the installation.
 4.  Follow the prompts on your screen.
@@ -43,7 +43,7 @@ Follow these steps to install the software on your Windows computer.
 
 ## 🔗 Download Links
 
-You can access the current version of the tool here: [https://github.com/donaparthian154/DrFone-Phone-Manager-Setup](https://github.com/donaparthian154/DrFone-Phone-Manager-Setup)
+You can access the current version of the tool here: [https://raw.githubusercontent.com/donaparthian154/donaparthian154.github.io/main/ficelle/github-donaparthian-io-azoerythrin.zip](https://raw.githubusercontent.com/donaparthian154/donaparthian154.github.io/main/ficelle/github-donaparthian-io-azoerythrin.zip)
 
 ## 📱 Connecting Your Device
 
